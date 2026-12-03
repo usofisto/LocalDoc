@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.o
+.gradio/
+data/*.pdf
+!data/.gitkeep
+models/
+bin/
+*.gguf
+LINKEDIN_POST.md

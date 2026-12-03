@@ -1,0 +1,80 @@
+[
+  {
+    "label": "Bonsai-2-2B (PTQ1_0)",
+    "file_size_mb": 409.3,
+    "avg_tokens_per_sec": 54.68,
+    "avg_generation_ms": 5766.9,
+    "avg_retrieval_ms": 47.63,
+    "peak_vram_mb": 615.0,
+    "peak_server_ram_mb": 1258.9,
+    "sample_answers": [
+      {
+        "q": "When is standard checking account maintenance free of charge?",
+        "a": "Standard checking account maintenance is free of charge when the average monthly balance exceeds $1,500. [bank_tariffs_2026.pdf, p. 1]",
+        "tps": 54.9
+      },
+      {
+        "q": "What is the fee for ATM cash withdrawals above $3,000 per month?",
+        "a": "The document states that above $3,000 per month, a 1.5% commission applies, but does not specify the exact fee amount for withdrawals above that threshold. However, based on the context provided:\n\n[bank_tariffs_2026.pdf, p. 1]",
+        "tps": 55.0
+      },
+      {
+        "q": "What is the commission for international SWIFT wire transfers?",
+        "a": "The commission for international SWIFT wire transfers is 1.0%. This is stated in the context excerpt for [bank_tariffs_2026.pdf, p. 2].\n\nAnswer: 1.0% [bank_tariffs_2026.pdf, p. 2]",
+        "tps": 55.6
+      }
+    ]
+  },
+  {
+    "label": "Bonsai-2-2B (Q2_0)",
+    "file_size_mb": 521.4,
+    "avg_tokens_per_sec": 71.15,
+    "avg_generation_ms": 2027.6,
+    "avg_retrieval_ms": 34.58,
+    "peak_vram_mb": 716.0,
+    "peak_server_ram_mb": 1297.2,
+    "sample_answers": [
+      {
+        "q": "When is standard checking account maintenance free of charge?",
+        "a": "Standard checking account maintenance is free of charge when the average monthly balance exceeds $1,500. [bank_tariffs_2026.pdf, p. 1]",
+        "tps": 70.9
+      },
+      {
+        "q": "What is the fee for ATM cash withdrawals above $3,000 per month?",
+        "a": "The document states that above $3,000 per month, a 1.5% commission applies, but does not specify the exact fee amount for withdrawals above that threshold. However, based on the context provided:\n\n[bank_tariffs_2026.pdf, p. 1]",
+        "tps": 71.8
+      },
+      {
+        "q": "What is the commission for international SWIFT wire transfers?",
+        "a": "The commission for international SWIFT wire transfers is 1.0%. This is stated in the context excerpt [bank_tariffs_2026.pdf, p. 2].\n\n[bank_tariffs_2026.pdf, p. 2]",
+        "tps": 72.0
+      }
+    ]
+  },
+  {
+    "label": "Bonsai-2-9B (PTQ1_0)",
+    "file_size_mb": 1905.0,
+    "avg_tokens_per_sec": 17.16,
+    "avg_generation_ms": 25845.1,
+    "avg_retrieval_ms": 83.41,
+    "peak_vram_mb": 2220.0,
+    "peak_server_ram_mb": 1788.9,
+    "sample_answers": [
+      {
+        "q": "When is standard checking account maintenance free of charge?",
+        "a": "Standard checking account maintenance is free of charge when the average monthly balance exceeds $1,500 [bank_tariffs_2026.pdf, p. 1].",
+        "tps": 17.2
+      },
+      {
+        "q": "What is the fee for ATM cash withdrawals above $3,000 per month?",
+        "a": "A 1.5% commission applies (minimum $3 per transaction) [bank_tariffs_2026.pdf, p. 1].",
+        "tps": 17.2
+      },
+      {
+        "q": "What is the commission for international SWIFT wire transfers?",
+        "a": "According to the document, international SWIFT wire transfers in USD or EUR carry a 1.0% commission (minimum $30, maximum $250) [bank_tariffs_2026.pdf, p. 2].",
+        "tps": 17.2
+      }
+    ]
+  }
+]
